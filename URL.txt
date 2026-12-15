@@ -39,3 +39,5 @@ https://thecleverprogrammer.com/2024/12/20/75-data-science-projects-with-python/
 
 https://microsoftlearning.github.io/mslearn-ai-studio/
 
+https://roadmap.sh/r/gcp-devops-to-ml-systems-and-ai-platform-engineering--2027
+
