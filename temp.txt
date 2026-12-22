@@ -1,0 +1,12 @@
+Hi, before implementing GDACDF-7677, could you please clarify:
+
+1. Is the required PR title format "<prefix>: <description>"?
+2. Are the only allowed prefixes break, feat, release, fix and hotfix?
+3. Are scopes like feat(api): allowed? Must prefixes be lowercase, with a space after the colon?
+4. Does validation apply only to PRs targeting main, or all branches? Should draft PRs be included?
+5. Should it rerun on PR creation, reopening, new commits and title edits?
+6. Which Harness project, GitHub connector and pipeline/template should I use?
+7. Who can configure this as a required GitHub check on both repos to block invalid merges?
+8. Should validation errors appear in the PR check, or is a PR comment also required?
+
+Please share a few valid and invalid PR title examples if available.
