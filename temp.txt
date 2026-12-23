@@ -8,3 +8,34 @@ A few remaining points:
 5. Can we verify that a failed validation check blocks merging on both branches? If no required-check rule exists, should I coordinate with Platform Enablers?
 
 I’ll ensure the validation result and helpful error message are visible directly in GitHub.
+
+
+
+
+These screenshots show Copilot’s summary of the meeting recap, rather than new confirmation from your lead. Combine them with your lead’s earlier written answers.
+
+Area	Current understanding
+
+Description after Jira ticket	Proposed example includes one, but whether it is optional or mandatory remains unclear.
+Jira key and digit count	Allowed project keys and strict digit limits remain unconfirmed.
+Target branches	Your lead previously said main, with develop also expected. Copilot’s “not answered” refers only to the recap it reviewed.
+Draft PRs	Still unanswered.
+Terraform	Recap suggests following the existing triggers directory; exact repository and connector are still needed.
+Merge blocking	Required GitHub check configuration and its owner remain unconfirmed.
+
+
+You don’t need to repeat every earlier question. Send this focused message:
+
+Hi, I’ve reviewed your answers and the meeting recap for GDACDF-7677.
+
+I’ll use the Virtual SRE Team Harness project and follow the existing Terraform trigger structure.
+
+Could you clarify the remaining details?
+
+1. For "feat: GDACDF-7677 Add validation", is the description optional, mandatory, or not allowed?
+2. Which Jira project keys are allowed, and must ticket numbers contain exactly 4–5 digits?
+3. I understand main and develop are intended targets. Should draft PRs also be validated?
+4. Please share the Terraform repository/path and GitHub connector reference.
+5. Who owns configuring the required GitHub check so validation failures block merging—our team or Platform Enablers?
+
+The allowed lowercase prefixes, space after the colon, no scopes, revalidation on PR changes, and GitHub-visible error messages are understood.
