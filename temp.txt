@@ -1,41 +1,16 @@
-Thanks, this clarifies most of the requirements.
+The Terraform trigger file should be in your team’s infrastructure/configuration GitHub repository, under the existing triggers directory mentioned in the meeting. The exact repository hasn’t been identified in the screenshots yet.
 
-A few remaining points:
-1. Must the title be exactly "feat: GDACDF-7677", or can a description follow the ticket?
-2. Are the 4/5-digit ticket numbers examples or strict limits, and which Jira project keys are allowed?
-3. Please confirm both main and develop are in scope, including draft PRs.
-4. Which Terraform repo/module manages these triggers, and which GitHub connector should I use?
-5. Can we verify that a failed validation check blocks merging on both branches? If no required-check rule exists, should I coordinate with Platform Enablers?
+The screenshots you shared show:
 
-I’ll ensure the validation result and helpful error message are visible directly in GitHub.
+- Harness connector settings — GitHub connection details.
+- Pipeline YAML — how the pipeline runs.
+- Neither shows the Terraform trigger file.
 
+In your team’s Terraform repository, search for:
 
+triggers
+harness_platform_triggers
 
+If you don’t know which repository to open, send your lead:
 
-These screenshots show Copilot’s summary of the meeting recap, rather than new confirmation from your lead. Combine them with your lead’s earlier written answers.
-
-Area	Current understanding
-
-Description after Jira ticket	Proposed example includes one, but whether it is optional or mandatory remains unclear.
-Jira key and digit count	Allowed project keys and strict digit limits remain unconfirmed.
-Target branches	Your lead previously said main, with develop also expected. Copilot’s “not answered” refers only to the recap it reviewed.
-Draft PRs	Still unanswered.
-Terraform	Recap suggests following the existing triggers directory; exact repository and connector are still needed.
-Merge blocking	Required GitHub check configuration and its owner remain unconfirmed.
-
-
-You don’t need to repeat every earlier question. Send this focused message:
-
-Hi, I’ve reviewed your answers and the meeting recap for GDACDF-7677.
-
-I’ll use the Virtual SRE Team Harness project and follow the existing Terraform trigger structure.
-
-Could you clarify the remaining details?
-
-1. For "feat: GDACDF-7677 Add validation", is the description optional, mandatory, or not allowed?
-2. Which Jira project keys are allowed, and must ticket numbers contain exactly 4–5 digits?
-3. I understand main and develop are intended targets. Should draft PRs also be validated?
-4. Please share the Terraform repository/path and GitHub connector reference.
-5. Who owns configuring the required GitHub check so validation failures block merging—our team or Platform Enablers?
-
-The allowed lowercase prefixes, space after the colon, no scopes, revalidation on PR changes, and GitHub-visible error messages are understood.
+Could you share the GitHub repository link and path to one existing Terraform trigger file in the triggers directory? The shared Harness link opens the connector settings, so I haven’t located the Terraform source yet.
