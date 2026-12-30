@@ -24,3 +24,9 @@ Could you share the GitHub repository link and path to one existing Terraform tr
 
 
 tnt01-pppmsa-ci-transformation-service
+
+
+<+eventPayload.pull_request.draft>
+Equals
+false
+<+eventPayload.pull_request.state>
