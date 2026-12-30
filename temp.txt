@@ -14,3 +14,10 @@ harness_platform_triggers
 If you don’t know which repository to open, send your lead:
 
 Could you share the GitHub repository link and path to one existing Terraform trigger file in the triggers directory? The shared Harness link opens the connector settings, so I haven’t located the Terraform source yet.
+
+
+
+              spec:
+                connectorRef: account.gcp_rtl_ssv_gar_ro_gsa
+                image: europe-docker.pkg.dev/ssv-rtl-devops-registry-624/release/docker.io/node:22.15.1
+                shell: Sh
