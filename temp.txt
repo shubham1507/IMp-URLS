@@ -32,3 +32,17 @@ false
 <+eventPayload.pull_request.state>
 
 tnt01-pppmsa-ci-transformation-service,ap-edh-dag-merge-pec-ci
+
+git pull --ff-only origin main
+
+git switch -c test/GDACDF-7677-pr-title-validation
+
+Set-Content -Path PR_TITLE_VALIDATION_TEST.md -Value "Temporary PR for testing Harness PR title validation. Do not merge."
+
+git add PR_TITLE_VALIDATION_TEST.md
+
+git commit -m "test: GDACDF-7677 verify PR title validation"
+
+git push -u origin test/GDACDF-7677-pr-title-validation
+
+
