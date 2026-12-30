@@ -46,3 +46,17 @@ git commit -m "test: GDACDF-7677 verify PR title validation"
 git push -u origin test/GDACDF-7677-pr-title-validation
 
 
+
+Thanks, Aggie. Could you please create a temporary non-draft PR in tnt01-pppmsa-ci-transformation-service targeting main, with a small documentation-only change?
+
+Title: feat: GDACDF-7677 Test PR title validation
+
+Please leave it unmerged and share the PR link. I’ll check whether Harness triggers and passes validation.
+
+After that, I’ll ask you to change the title to:
+ /feat: GDACDF-7677 Test PR title validation
+(with no leading space)
+
+This should trigger another run and fail validation. We can then restore the valid title and close the test PR.
+
+
