@@ -30,3 +30,5 @@ tnt01-pppmsa-ci-transformation-service
 Equals
 false
 <+eventPayload.pull_request.state>
+
+tnt01-pppmsa-ci-transformation-service,ap-edh-dag-merge-pec-ci
