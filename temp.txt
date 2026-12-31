@@ -1,0 +1,8 @@
+envVariables:
+  PR_TITLE: "feat: GDACDF-7677 Test validation"
+  PR_DRAFT: "false"
+  PR_STATE: "open"
+  PR_BASE_BRANCH: "main"
+  PR_REPOSITORY: "tnt01-pppmsa-ci-transformation-service"
+  ALLOWED_JIRA_KEYS: "GDACDF"
+  ALLOWED_REPOSITORIES: "tnt01-pppmsa-ci-transformation-service,ap-edh-dag-merge-pec-ci"
